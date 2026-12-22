@@ -1,0 +1,98 @@
+{
+ "run": "n1210-46-run6-cc0",
+ "made": "2026-12-22T03:39:28+00:00",
+ "source": {
+  "file": "decaf-neutral-light.HD.mp4",
+  "drive_id": "",
+  "md5": "6c0d169e53abe80881eb28e9478d02ab",
+  "bytes": 531188942,
+  "duration_s": 373.19,
+  "owner": "Tracey Jaquith (creator and uploader, archive.org item decaf-neutral-light)",
+  "uploaded": "2015-08-15",
+  "license": "CC0 1.0 Universal (public domain dedication), licenseurl http://creativecommons.org/publicdomain/zero/1.0/ as set by the uploader on the archive.org item; read 2026-12-22",
+  "source_url": "https://archive.org/details/decaf-neutral-light"
+ },
+ "clips": [
+  {
+   "rank": 1,
+   "file": "clip-01.mp4",
+   "start": 338.73,
+   "end": 369.65,
+   "duration": 30.93,
+   "hook": "Corruption. Well, I didn't see anything obvious like that",
+   "why": "local planner: 111 words in 30.9 s",
+   "bytes": 15489830,
+   "sha256": "f32c32932ec62eb111e10ce7bd5c57d22efe04a917296e56bedaca7ab2852a25",
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "rank": 2,
+   "file": "clip-02.mp4",
+   "start": 161.9,
+   "end": 183.76,
+   "duration": 21.89,
+   "hook": "After I had flailed at Radio Shack and bought tons of parts",
+   "why": "local planner: 77 words in 21.9 s",
+   "bytes": 18133772,
+   "sha256": "bc0316142f4f7df5f655aec12263e29ce74c2ce757ae54b0fe124213863ee009",
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "rank": 3,
+   "file": "clip-03.mp4",
+   "start": 18.2,
+   "end": 42.64,
+   "duration": 24.46,
+   "hook": "Went through the bike look through all the different...",
+   "why": "local planner: 82 words in 24.4 s",
+   "bytes": 22168064,
+   "sha256": "927ea0648240f9c98bce30b3ebe3506e323bf2a9ac8a1c5e0c39f17041ee9b1a",
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "rank": 4,
+   "file": "clip-04.mp4",
+   "start": 249.6,
+   "end": 275.8,
+   "duration": 26.23,
+   "hook": "Only when you're not in first or second because once you...",
+   "why": "local planner: 85 words in 26.2 s",
+   "bytes": 18589250,
+   "sha256": "a129f85b999bd101c848a2146415217c17d8ce1fc19f6cb3404e86da568b6416",
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "rank": 5,
+   "file": "clip-05.mp4",
+   "start": 312.89,
+   "end": 337.57,
+   "duration": 24.69,
+   "hook": "That seemed like it came out When we came up here, we'll...",
+   "why": "local planner: 70 words in 24.7 s",
+   "bytes": 16798991,
+   "sha256": "7f6181eff420dee62bb078854515e142ad98643bbbef76767dbe45f37b647782",
+   "w": 1080,
+   "h": 1920
+  }
+ ],
+ "render": {
+  "tool": "ffmpeg 7.0.2-static",
+  "size": "1080x1920",
+  "codec": "libx264 + aac",
+  "captions": "burned-in from the transcript (ASS)",
+  "hook": "not burned in: each clip's hook is its suggested title"
+ },
+ "cost": {
+  "transcription": "local faster-whisper on CPU, $0",
+  "planner": {
+   "route": "local",
+   "model": null,
+   "cost_usd": 0.0
+  },
+  "cuts": "ffmpeg, $0"
+ }
+}
