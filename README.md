@@ -2,7 +2,7 @@
 
 One command turns one long video into short vertical clips with burned-in captions. It runs on your own computer. No account, no upload, no API key.
 
-**Get the script: [Clip Studio on Gumroad, $9](https://vedovino.gumroad.com/l/uhvhts)** (one Python file, a README and five sample clips).
+**Get the script: [Clip Studio on Gumroad, $9](https://vedovino.gumroad.com/l/uhvhts?utm_source=github&utm_medium=readme&utm_campaign=clip-studio)** (one Python file, a README and five sample clips).
 
 This repository is the public page for the tool: what it does, a real sample run, and its limits. The script itself is in the Gumroad download.
 
